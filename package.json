@@ -1,0 +1,12 @@
+{
+  "name": "demo-nodejs-paas",
+  "version": "1.0.0",
+  "description": "Application Node.js de démonstration pour la plateforme PaaS Proxmox",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
